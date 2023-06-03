@@ -24,6 +24,7 @@ The bridge does not ship with service configurations, so you need to set this up
    User=fx_cast
    ExecStart=/opt/fx_cast/fx_cast_bridge -d
    Restart=always
+   KillSignal=SIGKILL
    
    [Install]
    WantedBy=multi-user.target
